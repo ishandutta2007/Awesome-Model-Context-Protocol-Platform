@@ -58,6 +58,7 @@ Below is a curated comparison table of commercial & hosted MCP platforms, sorted
 | **[Smithery](https://smithery.ai/)** | **$45M Valuation** | $15.00 / month (Developer Pro) | Free forever (Up to 3 hosted MCP servers, public registry access) | Specialized registry and hosting infrastructure for discovering and deploying MCP servers. |
 | **[Toolhouse](https://www.toolhouse.ai/)** | **$30M Valuation** | $49.00 / month (Pro Tier) | Free forever (500 execution minutes/month) | Serverless cloud execution platform for agent functions, tool calling, and MCP hosted servers. |
 | **[MCP.run](https://mcp.run/)** | **$15M Valuation** | $10.00 / month (Hobbyist) | Free forever (10k invocations/month, 2 active servers) | Lightweight edge runtime and proxy hosting for community and custom MCP tools. |
+| **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** | **Private** (Asha Wallet LLC) | $0 / month subscription (prepaid pay-as-you-go spend) | Free forever keyless Docs MCP (`https://imbawallet.com/mcp/docs`) & MIT Agent Skill | Hosted Streamable HTTP MCP servers (`/mcp/docs` + Ed25519 `/mcp/spend`) for virtual Visa/MC cards, 150+ country eSIMs, 20,000+ gift cards, and KYT screening with zero crypto-withdrawal endpoints. |
 
 ---
 
