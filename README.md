@@ -58,6 +58,7 @@ Below is a curated comparison table of commercial & hosted MCP platforms, sorted
 | **[Smithery](https://smithery.ai/)** | **$45M Valuation** | $15.00 / month (Developer Pro) | Free forever (Up to 3 hosted MCP servers, public registry access) | Specialized registry and hosting infrastructure for discovering and deploying MCP servers. |
 | **[Toolhouse](https://www.toolhouse.ai/)** | **$30M Valuation** | $49.00 / month (Pro Tier) | Free forever (500 execution minutes/month) | Serverless cloud execution platform for agent functions, tool calling, and MCP hosted servers. |
 | **[MCP.run](https://mcp.run/)** | **$15M Valuation** | $10.00 / month (Hobbyist) | Free forever (10k invocations/month, 2 active servers) | Lightweight edge runtime and proxy hosting for community and custom MCP tools. |
+| **[Tenderline.uk](https://tenderline.uk/ai-assistant)** | Hosted read-only Streamable HTTP MCP server (`https://mcp.tenderline.uk/mcp`, OAuth 2.1) for UK public procurement intelligence: Find a Tender and Contracts Finder search, buyer/supplier profiles, CPV codes, and lot-level competition |
 
 ---
 
